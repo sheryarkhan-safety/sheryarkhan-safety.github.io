@@ -1,0 +1,14 @@
+# Sheryar Khan
+
+> Sheryar Khan is a London-based Safety & Security and Health & Safety professional. He is Assistant Manager for Safety & Security and Health & Safety at DoubleTree by Hilton London, Tower of London, a 583-room hotel, and covers Duty Manager at weekends. He is SIA licensed, holds First Aid Level 3 and Food Safety Level 3, and is booked to sit the NEBOSH National General Certificate in February 2027.
+
+He works across security operations, fire and life safety, health and safety auditing, food safety and HACCP, key control, CCTV, contractor and agency management, incident response and preliminary investigations. Before his current hotel he worked as a duty security officer at London Hilton on Park Lane, The Dorchester, Raffles London, Virgin Hotels London, Broadwick Soho and Templeton Garden. Earlier he spent eighteen years in the United States in technical support supervision, operations and running his own business. He holds a BE in Computer Science from The University of Texas at Arlington.
+
+He designs and builds the tools his department works from: a guided inspection walk-round for phone and tablet, key control reporting from key cabinet data, an audit report system, agency event scheduling, a staff locker register, a procedure library and food safety study tools. Screenshots on the site use demonstration data only.
+
+## Pages
+
+- [Portfolio](https://sheryarkhan-safety.github.io/): what he does, the systems he built, his inspection method, investigation approach, Martyn's Law readiness, learning and experience
+- [CV](https://sheryarkhan-safety.github.io/cv.html): full CV, print-ready
+- [Contact](https://sheryarkhan-safety.github.io/#contact): email and LinkedIn
+- [LinkedIn](https://www.linkedin.com/in/eagleeye2025/)
