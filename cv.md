@@ -52,7 +52,7 @@ London Hilton on Park Lane (full time, June 2025 to January 2026), The Dorcheste
 
 ## Systems I built
 
-Screenshots of each system, with demonstration data, are on the [portfolio systems page](https://sheryarkhan-safety.github.io/#work), and the [inspection method](https://sheryarkhan-safety.github.io/#inspect) shows how a walk-round runs.
+Screenshots of each system, with demonstration data, are on the [systems pages](https://sheryarkhan-safety.github.io/systems/), and the [inspection method](https://sheryarkhan-safety.github.io/#inspect) shows how a walk-round runs.
 
 - Inspection system: a guided walk-round for phone and tablet with sixteen area guides and a Word report at the end.
 - Key control reporting from key cabinet event data: keys out, overdue, exceptions, trends and a shift handover sheet.

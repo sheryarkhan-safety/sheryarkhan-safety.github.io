@@ -66,73 +66,91 @@ How hotel duties map to corporate and facilities management roles
 
 Each one started with a paper form or a spreadsheet that wasn't doing the job. The screens below use demonstration data: apart from my own name, every name and number is made up.
 
+[All eight systems, one page each](https://sheryarkhan-safety.github.io/systems/)
+
 ### Inspection system
 
 A guided walk-round on phone, tablet or desktop. For each area it says what to check, where to look, how to check it and the standard it has to meet, with the law or guidance it rests on. Findings are recorded on the spot with a photo and a rating, and the walk ends in a finished Word report.
 
-Sixteen area guides cover the whole building, from kitchens and bars to plant rooms and the roof. The kitchen, bar, restaurant and guest room guides are in daily use.
+Sixteen area guides are written, from kitchens and guest floors to plant rooms and the roof.
 
-- 
-- 
-- 
-- 
+- [Home screen: inspections waiting for a report, and what the guides cover.](https://sheryarkhan-safety.github.io/assets/img/inspection-1.webp)
+- [An area guide: what to check, where to look, how to check it and the standard.](https://sheryarkhan-safety.github.io/assets/img/inspection-2.webp)
+- [A failed check recorded on a phone: what was seen, exactly where, a rating and a photo.](https://sheryarkhan-safety.github.io/assets/img/inspection-3.webp)
+- [The Word report: photo, standard, risk, action, owner and evidence of closure.](https://sheryarkhan-safety.github.io/assets/img/inspection-4.webp)
+
+[How the inspection system works](https://sheryarkhan-safety.github.io/systems/inspection-system/)
 
 ### Key control reporting
 
 Reads the key cabinet's own event reports and turns them into a daily picture: which keys are out, who holds them, which are past their time limit, and every exception the cabinet logged. One click drafts the chase email, and a shift handover sheet prints the key position at the start and end of each shift.
 
-- 
-- 
-- 
-- 
+- [Key cabinet events turned into a daily picture: keys out, overdue and missing.](https://sheryarkhan-safety.github.io/assets/img/keys-1.webp)
+- [Every key out of the cabinet, longest first, with one click to chase the holder.](https://sheryarkhan-safety.github.io/assets/img/keys-2.webp)
+- [Keys held past the amber and red time limits.](https://sheryarkhan-safety.github.io/assets/img/keys-3.webp)
+- [The key position at the start and end of a shift, ready to print.](https://sheryarkhan-safety.github.io/assets/img/keys-4.webp)
+
+[How key control reporting works](https://sheryarkhan-safety.github.io/systems/key-control/)
 
 ### Audit report system
 
 Turns a walk-round into a finished report. Each finding carries what was seen, the risk, the action, the owner and the law it rests on. The summary and the priority table build themselves, and before export the tool lists anything still unfinished.
 
-- 
-- 
-- 
-- 
+- [Walk-round findings grouped by area and rated High, Medium or Low.](https://sheryarkhan-safety.github.io/assets/img/audit-1.webp)
+- [Each finding records what was seen, the risk, the action, the owner and the law.](https://sheryarkhan-safety.github.io/assets/img/audit-2.webp)
+- [The priority table builds itself from the High findings.](https://sheryarkhan-safety.github.io/assets/img/audit-3.webp)
+- [One click turns the walk-round into a Word report.](https://sheryarkhan-safety.github.io/assets/img/audit-4.webp)
+
+[How the audit report system works](https://sheryarkhan-safety.github.io/systems/audit-report-system/)
 
 ### Agency scheduling
 
 Plans agency security cover from the event sheets. Every revision of an event sheet is checked before cover is approved, guest numbers are tested against room and floor limits minute by minute, and the agency's invoice is checked line by line against the hours booked. No money is shown here.
 
-- 
-- 
-- 
-- 
+- [The week's agency cover at a glance: officer, post, shift and hours.](https://sheryarkhan-safety.github.io/assets/img/agency-1.webp)
+- [Event sheets read three ways and checked before anything is approved.](https://sheryarkhan-safety.github.io/assets/img/agency-2.webp)
+- [Guests in every room at a chosen minute, against room and floor limits.](https://sheryarkhan-safety.github.io/assets/img/agency-3.webp)
+- [The agency invoice checked line by line against the hours booked.](https://sheryarkhan-safety.github.io/assets/img/agency-4.webp)
+
+[How agency scheduling works](https://sheryarkhan-safety.github.io/systems/agency-scheduling/)
 
 ### Procedure library
 
 The department's written procedures, 21 in four series, each in a team version and a manager version so that authority limits sit on the page. Titles only here: the procedures belong to my employer.
 
-- 
-- 
+- [Part of the procedure register: codes, titles and audience only.](https://sheryarkhan-safety.github.io/assets/img/procedures-1.webp)
+- [The form agency officers complete at the end of a shift. Blank template.](https://sheryarkhan-safety.github.io/assets/img/procedures-2.webp)
+
+[About the procedure library](https://sheryarkhan-safety.github.io/systems/procedure-library/)
 
 ### Staff locker register
 
 One register for both changing rooms: who holds which locker, what is free and what is out of use. Two sheets pull out anyone holding more than one locker and every locker that needs repair.
 
-- 
-- 
-- 
+- [Every locker with its holder, status and condition, and live counts along the top.](https://sheryarkhan-safety.github.io/assets/img/lockers-1.webp)
+- [Anyone holding more than one locker, on one sheet.](https://sheryarkhan-safety.github.io/assets/img/lockers-2.webp)
+- [Every locker out of use, pulled onto one repair list.](https://sheryarkhan-safety.github.io/assets/img/lockers-3.webp)
+
+[How the locker register works](https://sheryarkhan-safety.github.io/systems/staff-lockers/)
 
 ### Food safety study tools
 
-Built to learn the food safety manual line by line: every heading traced to the procedure that carries it, pocket drills on critical limits, and scenario drills that ask what you do first.
+Built to learn food safety properly: every topic mapped to the procedure that carries it, pocket drills on critical limits, and scenario drills that ask what you do first.
 
-- 
-- 
-- 
+- [A study set with every topic mapped to the procedure that carries it.](https://sheryarkhan-safety.github.io/assets/img/food-1.webp)
+- [Pocket drills for food safety limits.](https://sheryarkhan-safety.github.io/assets/img/food-2.webp)
+- [Scenario drills: what do you do first?](https://sheryarkhan-safety.github.io/assets/img/food-3.webp)
+
+[About the food safety study tools](https://sheryarkhan-safety.github.io/systems/food-safety-study/)
 
 ### Contractor and agency control (in development)
 
 Will sign contractors and agency officers in and out, check an officer's SIA licence at the start of a shift, show the control room who is on site and which keys and radios are out, and produce attendance logs for timesheet checks. Shown on sample data.
 
-- 
-- 
+- [In development: who is on site, and which keys and radios are out. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-1.webp)
+- [In development: agency officers clock in and out against their SIA licence. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-2.webp)
+
+[What contractor and agency control will do](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/)
 
 ## How I inspect an area
 

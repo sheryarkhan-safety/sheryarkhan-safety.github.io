@@ -2,4 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sheryarkhan-safety.github.io/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sheryarkhan-safety.github.io/cv.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/inspection-system/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/key-control/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/audit-report-system/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/agency-scheduling/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/procedure-library/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/staff-lockers/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/food-safety-study/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sheryarkhan-safety.github.io/systems/contractor-agency-control/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

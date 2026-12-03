@@ -16,3 +16,17 @@ He designs and builds the tools his department works from: a guided inspection w
 - [CV as Markdown](https://sheryarkhan-safety.github.io/cv.md): the full CV as plain text
 - [Contact](https://sheryarkhan-safety.github.io/#contact): email and LinkedIn
 - [LinkedIn](https://www.linkedin.com/in/eagleeye2025/)
+
+## Systems
+
+Each system has its own page with screenshots on demonstration data, how it works and the standards behind it.
+
+- [All systems](https://sheryarkhan-safety.github.io/systems/): Eight systems I designed and built for my safety and security department: inspections, key control, audit reports, agency cover, procedures and more.
+- [Inspection system](https://sheryarkhan-safety.github.io/systems/inspection-system/): A guided walk-round for phone, tablet and desktop that says what to check in each area and why, records findings with a photo and writes the Word report. Markdown: https://sheryarkhan-safety.github.io/systems/inspection-system/index.md
+- [Key control reporting](https://sheryarkhan-safety.github.io/systems/key-control/): Turns a key cabinet's own event export into a daily picture: keys out, who holds them, overdue keys, exceptions, trends and a shift handover sheet. Markdown: https://sheryarkhan-safety.github.io/systems/key-control/index.md
+- [Audit report system](https://sheryarkhan-safety.github.io/systems/audit-report-system/): Turns a walk-round into a finished Word report: findings rated by risk, each with an owner, an action and the law, and a priority table that builds itself. Markdown: https://sheryarkhan-safety.github.io/systems/audit-report-system/index.md
+- [Agency scheduling](https://sheryarkhan-safety.github.io/systems/agency-scheduling/): Plans agency security cover from event sheets, checks each revision, tests guest numbers against room and floor limits, and checks invoices against hours. Markdown: https://sheryarkhan-safety.github.io/systems/agency-scheduling/index.md
+- [Procedure library](https://sheryarkhan-safety.github.io/systems/procedure-library/): Twenty-one security and safety procedures in four series, each in a team version and a manager version, so authority limits sit on the page. Markdown: https://sheryarkhan-safety.github.io/systems/procedure-library/index.md
+- [Staff locker register](https://sheryarkhan-safety.github.io/systems/staff-lockers/): One register for both staff changing rooms: who holds each locker, what is free or out of use, live counts, and sheets that build the repair list. Markdown: https://sheryarkhan-safety.github.io/systems/staff-lockers/index.md
+- [Food safety study tools](https://sheryarkhan-safety.github.io/systems/food-safety-study/): Study tools for food safety: every topic mapped to the procedure that carries it, drills on critical limits, and scenario drills that ask what to do first. Markdown: https://sheryarkhan-safety.github.io/systems/food-safety-study/index.md
+- [Contractor and agency control](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/): In development: signs contractors and agency officers in and out, checks SIA licences at shift start, and shows who is on site and which keys are out. Markdown: https://sheryarkhan-safety.github.io/systems/contractor-agency-control/index.md
