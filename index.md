@@ -215,7 +215,7 @@ The [full CV](https://sheryarkhan-safety.github.io/cv.html) has every role, date
 
 3.  ### Duty Security Officer, agency
 
-    London Hilton on Park Lane, full time, June 2025 to January 2026. The Dorchester, Raffles and other London hotels, part time, from July 2024.
+    London Hilton on Park Lane, full time, June 2025 to January 2026. The Dorchester, Raffles and other London hotels, part time, from June 2024.
 
     Patrols, access control, CCTV, event and VIP security, electronic locking and digital keys, key control and lost property.
 
@@ -225,7 +225,13 @@ The [full CV](https://sheryarkhan-safety.github.io/cv.html) has every role, date
 
     Led an overnight audit team across stores in South and East London.
 
-5.  ### Earlier, in the United States
+5.  ### Store Helper
+
+    Sainsbury's. September 2023 to February 2024.
+
+    First role after arriving in the UK.
+
+6.  ### Earlier, in the United States
 
     2002 to 2023, including Verizon, 2005 to 2009.
 

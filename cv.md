@@ -37,7 +37,7 @@ Same hotel.
 - Front-line security on a 24-hour rota: patrols, CCTV, access control, alarm response and incident reporting.
 - Took on electronic lock and guest safe fault work beyond the officer remit. Team Member of the Month, June 2026.
 
-### Duty Security Officer, agency Jul 2024 to Jan 2026
+### Duty Security Officer, agency Jun 2024 to Feb 2026
 
 London Hilton on Park Lane (full time, June 2025 to January 2026), The Dorchester, Raffles London, Virgin Hotels London, Broadwick Soho and Templeton Garden.
 
@@ -47,6 +47,7 @@ London Hilton on Park Lane (full time, June 2025 to January 2026), The Dorcheste
 ### Earlier career
 
 - Stock Take Auditor and Team Lead, Tesco, London, February 2024 to March 2025.
+- Store Helper, Sainsbury's, September 2023 to February 2024. First role after arriving in the UK.
 - Founder, an e-commerce analytics business, Dallas, 2020 to 2023 (sold).
 - United States, 2002 to 2020, including technical support supervision and operations management at Verizon, 2005 to 2009.
 
