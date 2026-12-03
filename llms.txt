@@ -12,5 +12,7 @@ He designs and builds the tools his department works from: a guided inspection w
 
 - [Portfolio](https://sheryarkhan-safety.github.io/): what he does, the systems he built, his inspection method, investigation approach, Martyn's Law readiness, learning and experience
 - [CV](https://sheryarkhan-safety.github.io/cv.html): full CV, print-ready
+- [Portfolio as Markdown](https://sheryarkhan-safety.github.io/index.md): the full portfolio page as plain text
+- [CV as Markdown](https://sheryarkhan-safety.github.io/cv.md): the full CV as plain text
 - [Contact](https://sheryarkhan-safety.github.io/#contact): email and LinkedIn
 - [LinkedIn](https://www.linkedin.com/in/eagleeye2025/)
