@@ -271,7 +271,7 @@ By email at sheryarsia@gmail.com or on LinkedIn.
 
 The quickest way to reach me is by email or LinkedIn.
 
-[sheryarsia@gmail.com](mailto:sheryarsia@gmail.com) [LinkedIn](https://www.linkedin.com/in/eagleeye2025/) [CV](https://sheryarkhan-safety.github.io/cv.html)
+[sheryarsia@gmail.com](mailto:sheryarsia@gmail.com) [LinkedIn](https://www.linkedin.com/in/sheryarkhan-safety/) [CV](https://sheryarkhan-safety.github.io/cv.html)
 
 Every screen on this site is a demonstration copy. Apart from my own name, every name, number and event shown is made up. No employer, guest or colleague information is shown.
 

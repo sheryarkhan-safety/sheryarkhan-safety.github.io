@@ -4,7 +4,7 @@
 
 Safety & Security and Health & Safety, Assistant Manager
 
-London. <sheryarsia@gmail.com>. [linkedin.com/in/eagleeye2025](https://www.linkedin.com/in/eagleeye2025/). [sheryarkhan-safety.github.io](https://sheryarkhan-safety.github.io/)
+London. <sheryarsia@gmail.com>. [linkedin.com/in/sheryarkhan-safety](https://www.linkedin.com/in/sheryarkhan-safety/). [sheryarkhan-safety.github.io](https://sheryarkhan-safety.github.io/)
 
 ## Profile
 
