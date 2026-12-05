@@ -145,10 +145,10 @@ Built to learn food safety properly: every topic mapped to the procedure that ca
 
 ### Contractor and agency control (in development)
 
-Will sign contractors and agency officers in and out, check an officer's SIA licence at the start of a shift, show the control room who is on site and which keys and radios are out, and produce attendance logs for timesheet checks. Shown on sample data.
+An offline sign-in kiosk for the staff entrance and a live board for the security desk. Contractors, agency officers and visitors sign in on a tablet, officers have their SIA licence checked at shift start, and the desk can see who is on site, what keys and radios they hold, and run a fire roll call with no network. Design mockups on sample data.
 
-- [In development: who is on site, and which keys and radios are out. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-1.webp)
-- [In development: agency officers clock in and out against their SIA licence. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-2.webp)
+- [In development: the security desk live board, showing who is on site and what they hold. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s6.webp)
+- [In development: the sign-in kiosk at the staff entrance. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s1.webp)
 
 [What contractor and agency control will do](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/)
 

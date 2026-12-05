@@ -1,4 +1,4 @@
-<!-- Plain-text copy of https://sheryarkhan-safety.github.io/systems/ for readers and tools that prefer Markdown. Last updated 3 December 2026. -->
+<!-- Plain-text copy of https://sheryarkhan-safety.github.io/systems/ for readers and tools that prefer Markdown. Last updated 5 December 2026. -->
 
 # Systems I designed and built
 
@@ -13,4 +13,4 @@ Every screen on these pages is a demonstration copy. Apart from my own name, eve
 - [Procedure library](https://sheryarkhan-safety.github.io/systems/procedure-library/): The procedure library I wrote and issued for my department: 21 procedures in four series, each in a team version for the officer doing the task and a manager version with the authority limits and escalation points.
 - [Staff locker register](https://sheryarkhan-safety.github.io/systems/staff-lockers/): One register for both staff changing rooms. It shows who holds each locker and what is free or out of use, and two sheets pull out anyone holding more than one locker and every locker that needs repair.
 - [Food safety study tools](https://sheryarkhan-safety.github.io/systems/food-safety-study/): Study tools I built to learn food safety properly: every topic mapped to the procedure that carries it, pocket drills on critical limits, and scenario drills that ask what you do first.
-- [Contractor and agency control](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/) (in development): A system that will sign contractors and agency officers in and out, check an officer's SIA licence at the start of a shift, show the control room who is on site and which keys and radios are out, and produce attendance logs for timesheet checks.
+- [Contractor and agency control](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/) (in development): An offline sign-in system for a hotel staff entrance. Contractors, agency security officers and visitors sign in on a tablet, and the security desk sees who is on site, what they are holding and what needs action.
