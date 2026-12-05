@@ -4,13 +4,13 @@
 
 Status: In development.
 
-An offline sign-in system for a hotel staff entrance. Contractors, agency security officers and visitors sign in on a tablet, and the security desk sees who is on site, what they are holding and what needs action.
+An offline sign-in system for a hotel loading bay entrance. Contractors, agency security officers and visitors sign in on a tablet, and the security desk sees who is on site, what they are holding and what needs action.
 
-Designed and built by Sheryar Khan. Runs on a kiosk tablet at the staff entrance and a PC on the security desk, with no internet. Stage 1 design mockups. Every name, company and licence number is made up.
+Designed and built by Sheryar Khan. Runs on a kiosk tablet at the loading bay entrance and a PC on the security desk, with no internet. Stage 1 design mockups. Every name, company and licence number is made up.
 
 ## Why I'm building it
 
-Most hotels still run the staff entrance on a paper book. Handwriting is hard to read, people forget to sign out, and keys and radios go out on a separate sheet. An agency officer's SIA licence gets checked when someone remembers to. When the fire alarm goes, nobody can say quickly who is still inside.
+Most hotels still run the loading bay entrance on a paper book. Handwriting is hard to read, people forget to sign out, and keys and radios go out on a separate sheet. An agency officer's SIA licence gets checked when someone remembers to. When the fire alarm goes, nobody can say quickly who is still inside.
 
 I wanted one record the security desk can trust at any hour, including when the network is down.
 
@@ -22,7 +22,7 @@ The duty security officer runs it from the desk. The security manager owns the s
 
 ## How it works
 
-There are two devices. An 11-inch Android tablet sits in a locked stand at the staff entrance, and a Windows PC sits in the security office. They talk over Bluetooth from a few metres apart. There is no internet connection and no cloud account, and each device keeps its own encrypted copy of the record.
+There are two devices. An 11-inch Android tablet sits in a locked stand at the loading bay entrance, and a Windows PC sits in the security office. They talk over Bluetooth from a few metres apart. There is no internet connection and no cloud account, and each device keeps its own encrypted copy of the record.
 
 Face sign-in is optional and stays on the tablet. Officers always need a PIN.
 
@@ -45,7 +45,7 @@ The stage 1 design mockups are finished, and those are the nine screens below. I
 
 ## Screens
 
-- [Kiosk start screen on an 11-inch tablet at the staff entrance. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s1.webp)
+- [Kiosk start screen on an 11-inch tablet at the loading bay entrance. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s1.webp)
 - [Face sign-in. It is optional and the camera only starts when the person taps. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s2.webp)
 - [Contractors scroll the Code of Practice to the end before they can sign. Text hidden here because each site writes its own. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s3.webp)
 - [Officer shift start: lateness to the minute, SIA licence status and a PIN. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s4.webp)

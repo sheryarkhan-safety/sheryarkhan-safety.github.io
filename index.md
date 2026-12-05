@@ -145,10 +145,10 @@ Built to learn food safety properly: every topic mapped to the procedure that ca
 
 ### Contractor and agency control (in development)
 
-An offline sign-in kiosk for the staff entrance and a live board for the security desk. Contractors, agency officers and visitors sign in on a tablet, officers have their SIA licence checked at shift start, and the desk can see who is on site, what keys and radios they hold, and run a fire roll call with no network. Design mockups on sample data.
+An offline sign-in kiosk for the loading bay entrance and a live board for the security desk. Contractors, agency officers and visitors sign in on a tablet, officers have their SIA licence checked at shift start, and the desk can see who is on site, what keys and radios they hold, and run a fire roll call with no network. Design mockups on sample data.
 
 - [In development: the security desk live board, showing who is on site and what they hold. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s6.webp)
-- [In development: the sign-in kiosk at the staff entrance. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s1.webp)
+- [In development: the sign-in kiosk at the loading bay entrance. Sample data.](https://sheryarkhan-safety.github.io/assets/img/contractor-s1.webp)
 
 [What contractor and agency control will do](https://sheryarkhan-safety.github.io/systems/contractor-agency-control/)
 
