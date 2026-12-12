@@ -66,7 +66,7 @@ How hotel duties map to corporate and facilities management roles
 
 Each one started with a paper form or a spreadsheet that wasn't doing the job. The screens below use demonstration data: apart from my own name, every name and number is made up.
 
-[All eight systems, one page each](https://sheryarkhan-safety.github.io/systems/)
+[All nine systems, one page each](https://sheryarkhan-safety.github.io/systems/)
 
 ### Inspection system
 
@@ -80,6 +80,12 @@ Sixteen area guides are written, from kitchens and guest floors to plant rooms a
 - [The Word report: photo, standard, risk, action, owner and evidence of closure.](https://sheryarkhan-safety.github.io/assets/img/inspection-4.webp)
 
 [How the inspection system works](https://sheryarkhan-safety.github.io/systems/inspection-system/)
+
+### Lock Battery Checker
+
+Reads the door lock system's battery report and turns it into a work list at any battery limit, with lifts and gates first. Officers mark each door on a live checklist as they go, the next report confirms the work, and the whole job prints as one evidence pack. It also shows which doors reach the limit in the coming weeks.
+
+[Try the live demo](https://sheryarkhan-safety.github.io/systems/lock-battery-checker/)
 
 ### Key control reporting
 
